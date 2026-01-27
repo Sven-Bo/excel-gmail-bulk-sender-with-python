@@ -41,14 +41,11 @@ This tool lets you send personalized bulk emails directly from Excel using Pytho
 [![YouTube Video](https://img.youtube.com/vi/FA2awDU9AV8/0.jpg)](https://youtu.be/FA2awDU9AV8)
 
 
-## 🤝 Connect with Me
-- 📺 **YouTube:** [CodingIsFun](https://youtube.com/c/CodingIsFun)
-- 🌐 **Website:** [PythonAndVBA](https://pythonandvba.com)
-- 💼 **LinkedIn:** [Sven Bosau](https://www.linkedin.com/in/sven-bosau/)
-- 📬 **Contact:** [Get in Touch](https://pythonandvba.com/contact)## Support 
-If you find my tutorials helpful, consider [supporting my work](https://pythonandvba.com/coffee-donation).
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://pythonandvba.com/coffee-donation)
-
+## Connect with Me
+- **YouTube:** [CodingIsFun](https://youtube.com/c/CodingIsFun)
+- **Website:** [PythonAndVBA](https://pythonandvba.com)
+- **LinkedIn:** [Sven Bosau](https://www.linkedin.com/in/sven-bosau/)
+- **Contact:** [Get in Touch](https://pythonandvba.com/contact)
 ## Feedback & Collaboration
 For feedback, suggestions, or potential collaboration opportunities, reach out at contact@pythonandvba.com.
 ![Logo](https://www.pythonandvba.com/banner-img)
