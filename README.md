@@ -35,17 +35,11 @@ This tool lets you send personalized bulk emails directly from Excel using Pytho
 4. Write your email body in the `EMAIL_BODY` sheet.
 5. Click the **Send Emails** button to start sending!
 
-
-
 ## Video Tutorial
 [![YouTube Video](https://img.youtube.com/vi/FA2awDU9AV8/0.jpg)](https://youtu.be/FA2awDU9AV8)
-
 
 ## Connect with Me
 - **YouTube:** [CodingIsFun](https://youtube.com/c/CodingIsFun)
 - **Website:** [PythonAndVBA](https://pythonandvba.com)
 - **LinkedIn:** [Sven Bosau](https://www.linkedin.com/in/sven-bosau/)
 - **Contact:** [Get in Touch](https://pythonandvba.com/contact)
-## Feedback & Collaboration
-For feedback, suggestions, or potential collaboration opportunities, reach out at contact@pythonandvba.com.
-![Logo](https://www.pythonandvba.com/banner-img)
