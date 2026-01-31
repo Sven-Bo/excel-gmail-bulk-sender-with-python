@@ -26,7 +26,7 @@ This tool lets you send personalized bulk emails directly from Excel using Pytho
 
 4. **Set Up Gmail App Password**:
    - For security, Gmail requires an app password instead of your regular password.
-   - Follow this [tutorial](https://docs.pythonandvba.com/gmail-blaster/guides/setting-up-an-app-password-in-gmail) to create your app password.
+   - Follow this [tutorial](https://pythonandvba.com/docs/gmail-blaster/guides/gmail-blaster-setting-up-an-app-password-in-gmail/) to create your app password.
 
 ## Usage
 1. Open the Excel file.
