@@ -2,6 +2,8 @@
 
 This tool lets you send personalized bulk emails directly from Excel using Python and Gmail. It's perfect for automating email campaigns, sending reports, or any task that involves reaching multiple recipients efficiently.
 
+> **Updated November 2026:** The Gmail Excel Blaster that this tool linked to (in its finished-sending message and in the Excel file) is retired. Its successor is [SheetCourier](https://pythonandvba.com/sheetcourier/), my mail merge app for Gmail and Outlook, so the links in `gmail_bulk_sender.py` and in the Excel file now point there. The app password guide link was updated too, because the old docs address no longer works. The email-sending code itself did not change.
+
 [![Download Files](https://img.shields.io/badge/Download-Files-blue?style=for-the-badge&logo=github)](gmail_bulk_sender)
 
 ![Demo](demo.png)
@@ -26,7 +28,7 @@ This tool lets you send personalized bulk emails directly from Excel using Pytho
 
 4. **Set Up Gmail App Password**:
    - For security, Gmail requires an app password instead of your regular password.
-   - Follow this [tutorial](https://pythonandvba.com/docs/gmail-blaster/guides/gmail-blaster-setting-up-an-app-password-in-gmail/) to create your app password.
+   - Follow this [tutorial](https://pythonandvba.com/docs/sheetcourier/guides/sheetcourier-connect-gmail/) to create your app password (steps 1 and 2 apply to this tool as well).
 
 ## Usage
 1. Open the Excel file.

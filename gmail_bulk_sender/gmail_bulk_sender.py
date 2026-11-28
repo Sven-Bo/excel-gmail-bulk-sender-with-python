@@ -7,8 +7,8 @@ Easily send personalized bulk emails directly from Excel using Python and Gmail.
 This tool simplifies email campaigns with features like placeholders, attachments, 
 and real-time delivery status.
 
-Looking for a VBA-based tool with more advanced features? 
-Try the Gmail Excel Blaster: https://pythonandvba.com/gmail-excel-blaster
+Looking for a ready-made app with more features?
+Try SheetCourier, my mail merge app for Gmail and Outlook: https://pythonandvba.com/sheetcourier/
 
 Created by Sven Bosau | PythonAndVBA.com
 Explore more solutions: https://pythonandvba.com/solutions
@@ -107,7 +107,7 @@ def main():
             prompt=(
                 "Sender email or app password is missing.\n"
                 "To set up a Gmail app password, please follow this guide:\n"
-                "https://docs.pythonandvba.com/gmail-blaster/guides/setting-up-an-app-password-in-gmail"
+                "https://pythonandvba.com/docs/sheetcourier/guides/sheetcourier-connect-gmail/"
             ),
             title="Missing Credentials",
             mode="critical",
@@ -220,16 +220,16 @@ def main():
             f"Task completed.\n\n"
             f"Emails sent successfully: {sent_count}\n\n"
             f"Check the Status column for details.\n\n"
-            f"Would you like to explore the advanced Gmail Bulk Sender for more features?"
+            f"Would you like to see SheetCourier, my mail merge app for Gmail and Outlook?"
         ),
         title="Task Completed",
         buttons="yes_no",
         mode="info",
     )
 
-    # Handle response for advanced tool
+    # Handle response for SheetCourier
     if button_value == "yes":
-        webbrowser.open("https://pythonandvba.com/gmail-excel-blaster")
+        webbrowser.open("https://pythonandvba.com/sheetcourier/")
 
 
 if __name__ == "__main__":
